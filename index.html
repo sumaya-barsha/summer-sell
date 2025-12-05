@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summer Sale Banner</title>
+    <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+
+    <section class="sale-banner">
+        <div class="text-box">
+            <p class="tag">--- SALE FEVER ---</p>
+            <h2>Purchase TK 200 or</h2>
+            <h2>above & get <span> 20% off</span></h2>
+
+            
+            <div class="promo-box">
+                <p class="promo-label">Use Promo Code</p>
+                
+                <button onclick="copyCode()"> SLL200</button>
+            </div>
+        </div>
+
+        <div class="image-box">
+            <img src="img/summer 1.png" alt="Summer Sale">
+        </div>
+    </section>
+    <!-- Shop Section -->
+<h2 class="shop-title">Super Shop</h2>
+
+<div class="shop-container">
+    <!-- Card 1 -->
+    <div class="card">
+        <img src="img/prod1.png" alt="">
+        <p class="price">500 TK</p>
+        <div class="stars">⭐⭐⭐⭐✰</div>
+        <button class="buy-btn" onclick="addToTotal(500)">Buy Now</button>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+        <img src="img/prod2.png" alt="">
+        <p class="price">600 TK</p>
+        <div class="stars">⭐⭐⭐⭐✰</div>
+        <button class="buy-btn" onclick="addToTotal(600)">Buy Now</button>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+        <img src="img/prod7.png" alt="">
+        <p class="price">600 TK</p>
+        <div class="stars">⭐⭐⭐✰✰</div>
+        <button class="buy-btn" onclick="addToTotal(600)">Buy Now</button>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+        <img src="img/prod4.png" alt="">
+        <p class="price">200 TK</p>
+        <div class="stars">⭐⭐⭐⭐✰</div>
+        <button class="buy-btn" onclick="addToTotal(200)">Buy Now</button>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="card">
+        <img src="img/prod5.png" alt="">
+        <p class="price">700 TK</p>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <button class="buy-btn" onclick="addToTotal(700)">Buy Now</button>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="card">
+        <img src="img/prod6.png" alt="">
+        <p class="price">900 TK</p>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <button class="buy-btn" onclick="addToTotal(900)">Buy Now</button>
+    </div>
+</div>
+
+<!-- Sidebar -->
+<div class="sidebar">
+
+    <div class="coupon-box">
+        <h4>Have coupon?</h4>
+        <input type="text" id="coupon" placeholder="Coupon code">
+        <button class="apply-btn" onclick="applyCoupon()">Apply</button>
+    </div>
+
+    <div class="total-box">
+        <p>Total price: <span id="total">0</span> TK</p>
+        <p>Discount: <span id="discount">0</span> TK</p>
+        <p><b>Total: <span id="final">0</span> TK</b></p>
+    </div>
+
+    <button class="make-btn">Make Purchase</button>
+
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

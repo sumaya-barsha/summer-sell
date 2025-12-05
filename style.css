@@ -1,0 +1,175 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff;
+}
+
+.sale-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 80px;
+    background: #fdf8e8;
+}
+
+.text-box {
+    max-width: 40%;
+}
+
+.text-box .tag {
+    color: #777;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.text-box h2 {
+    font-size: 28px;
+    color: #444;
+}
+
+.text-box h2 span {
+    color: #e6005c;
+}
+
+.promo-label {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #777;
+}
+
+.promo-box {
+    display: inline-flex;
+    align-items: center;
+    background: #fff;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-top: 10px;
+    border: 1px  #ccc;
+}
+
+.promo-box span {
+    font-weight: bold;
+    color: #e6005c;
+    margin-right: 10px;
+}
+
+.promo-box button {
+    background: #e6005c;
+    color: #fff;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.image-box img {
+    width: 300px;
+}
+/* ---- Shop Items ---- */
+.shop-title {
+    margin-left: 40px;
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.shop-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px 40px;
+    width: 70%;
+    float: left;
+}
+
+/* ---- Product Card ---- */
+.card {
+    background: #0f1117;
+    padding: 20px;
+    border-radius: 12px;
+    color: #fff;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.card img {
+    width: 80%;
+    height: 150px;
+    object-fit: contain;
+}
+
+.price {
+    margin: 10px 0;
+    color: #ffa726;
+    font-weight: bold;
+}
+
+.stars {
+    color: #ffdd55;
+    margin-bottom: 10px;
+}
+
+.buy-btn {
+    border: none;
+    background: #4c58ff;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.buy-btn:hover {
+    background: #3748ff;
+}
+
+/* ---- Coupon & Total ---- */
+.sidebar {
+    width: 25%;
+    float: right;
+    margin-top: 30px;
+    margin-right: 20px;
+}
+
+.coupon-box {
+    background: #e8e8e8;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.coupon-box input {
+    width: 95%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.apply-btn {
+    background: #ff4081;
+    border: none;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.make-btn {
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    background: #ff0a78;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.total-box {
+    margin-top: 20px;
+    padding: 20px;
+    background: #e8e8e8;
+    border-radius: 8px;
+}
+
